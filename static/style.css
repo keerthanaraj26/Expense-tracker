@@ -1,0 +1,47 @@
+body {
+    font-family: Poppins, sans-serif;
+    background-color: #f4f6f8;
+    display: grid;
+    justify-content: center;
+}
+
+h2 {
+    display: grid;
+    justify-content: center;
+    color: #2c3e50;
+}
+
+form {
+    font-family: Poppins, sans-serif;
+    background: rgb(34, 238, 92);
+    padding: 20px;
+    width: 300px;
+    border-radius: 6px;
+}
+
+input {
+    width: 80%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    display: block;
+    margin: 10px auto;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    display: block;
+    margin: 20px auto;
+}
+
+button:hover {
+    background-color: rgb(243, 176, 30);
+}
+
+a {
+    width: fit-content;
+    display: block;
+    margin: 5px auto;
+}

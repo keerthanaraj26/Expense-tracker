@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monthly Summary</title>
+    <link rel="stylesheet" href="static/style.css">
+
+</head>
+<body>
+    <h2>Monthly Expense Summary</h2>
+
+    <form method="POST">
+        <label>Month (MM):</label>
+        <input type="text" name="month" required>
+
+        <label>Year (YYYY):</label>
+        <input type="text" name="year" required>
+
+        <button type="submit">Calculate</button>
+
+        {% if month and year %}
+        <div class="summary-result">
+            {% if total > 0 %}
+                <h3>Total for {{ month }}-{{ year }}: ₹{{ total }}</h3>
+            {% else %}
+                <h3>No data found for {{ month }}-{{ year }}</h3>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        <a href="/">Back</a>
+    </form>
+
+</body>
+</html>
